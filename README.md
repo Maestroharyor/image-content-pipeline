@@ -1,5 +1,7 @@
 # image-content-pipeline
 
+> **Moved.** This pipeline now lives in [`image/` of content-pipeline](https://github.com/Maestroharyor/content-pipeline/tree/main/image), with its full history (git subtree). This repo is archived and read-only; clone content-pipeline instead.
+
 Hand it a video, an audio file, a link or a block of text. Get back branded social-media graphics —
 the same idea rendered in several layouts, exported at several aspect ratios, with the post copy written
 for each platform.
